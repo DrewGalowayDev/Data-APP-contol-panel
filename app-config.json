@@ -1,5 +1,5 @@
 {
-  "appEnabled": true,
+  "appEnabled": false,
   "message": "App Console Pending. Please consult the developer for help.",
   "title": "BEESAM Data",
   "maintenanceMode": false,
